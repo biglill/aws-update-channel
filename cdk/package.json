@@ -1,0 +1,19 @@
+{
+  "name": "update-channel-cdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CDK app for the two update-feed stacks. Its dependencies live here and nowhere else.",
+  "scripts": {
+    "test": "tsc --noEmit && node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "synth": "cdk synth --quiet"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "aws-cdk": "2.1133.0",
+    "aws-cdk-lib": "2.262.1",
+    "constructs": "10.7.1",
+    "typescript": "5.9.3"
+  }
+}

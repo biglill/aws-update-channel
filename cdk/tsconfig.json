@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "es2023",
+    "lib": ["es2023"],
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "types": ["node"],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitOverride": true,
+    "skipLibCheck": true,
+
+    // Nothing is compiled: node runs the .ts sources directly by stripping types, and tsc is here
+    // purely to check them. erasableSyntaxOnly is what keeps that true — it rejects enums,
+    // namespaces and parameter properties, which type stripping cannot erase and which would turn a
+    // clean typecheck into a runtime SyntaxError at `cdk synth`.
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true
+  },
+  "include": ["bin/**/*.ts", "test/**/*.ts", "update-feed-stack.ts"]
+}

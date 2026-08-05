@@ -1,0 +1,7 @@
+{
+  "name": "update-channel-node-client",
+  "private": true,
+  "type": "commonjs",
+  "main": "feedclient.js",
+  "description": "CommonJS scope marker. The kit is ESM; packages/desktop-app is type:commonjs and require()s feedclient.js, which needs module.exports to exist."
+}

@@ -1,0 +1,9 @@
+{
+  "app": "node bin/app.ts",
+  "output": "cdk.out",
+  "requireApproval": "any-change",
+  "context": {
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/aws-iam:minimizePolicies": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "update-channel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Authenticated multi-product software update channel on AWS (S3 + Lambda + API Gateway), with a CDK construct, a publisher CLI, and a feed client. Zero runtime dependencies.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
